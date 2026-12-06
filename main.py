@@ -1,6 +1,6 @@
 import os
 
-EXCUSE = "Sorry I'm late: I joined the 9am stand-up from my hallway, said 'no blockers', then found my keys in my hand at 9:07."
+EXCUSE = "Sorry I'm late: 'No blockers,' I told stand-up at 9:01. The keys in my hand supervised my search till 9:12."
 
 
 def main():
